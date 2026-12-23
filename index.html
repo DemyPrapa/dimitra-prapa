@@ -607,134 +607,6 @@
       .trail path.on {
         stroke: var(--plum);
       }
-      /* ========== Letters (envelopes) ========== */
-      .envs {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 40px;
-        max-width: 860px;
-        margin: 0 auto;
-      }
-      .eslot {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-      }
-      .env {
-        position: relative;
-        width: min(340px, 100%);
-        aspect-ratio: 3/2;
-        border: 0;
-        background: none;
-        cursor: pointer;
-        transform: rotate(var(--r));
-        transition: transform 0.3s;
-        margin: 96px 0 22px;
-        perspective: 900px;
-      }
-      .env:hover,
-      .env:focus-visible {
-        transform: rotate(0) translateY(-4px);
-      }
-      .env > * {
-        position: absolute;
-        display: block;
-      }
-      .eb {
-        inset: 0;
-        background: #efe3d2;
-        border-radius: 4px;
-        box-shadow: 0 18px 30px -16px #4e2f6e88;
-        z-index: 1;
-      }
-      .ep {
-        left: 6%;
-        right: 6%;
-        top: 4%;
-        height: 92%;
-        background: #fbf5e8;
-        border-radius: 2px;
-        z-index: 2;
-        transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.3, 1);
-        padding: 16% 12% 0;
-        box-shadow: 0 1px 4px #0002;
-      }
-      .ep i {
-        display: block;
-        height: 3px;
-        background: #d9cdb8;
-        border-radius: 2px;
-        margin-bottom: 9px;
-      }
-      .ep i:nth-child(2) {
-        width: 80%;
-      }
-      .ep i:nth-child(3) {
-        width: 92%;
-      }
-      .ep i:nth-child(4) {
-        width: 60%;
-      }
-      .eq {
-        inset: 0;
-        z-index: 4;
-        background: #f4e9d8;
-        border-radius: 4px;
-        clip-path: polygon(0 0, 50% 56%, 100% 0, 100% 100%, 0 100%);
-        pointer-events: none;
-      }
-      .ef {
-        left: 0;
-        right: 0;
-        top: 0;
-        height: 60%;
-        background: #e9dac4;
-        z-index: 5;
-        clip-path: polygon(0 0, 100% 0, 50% 93%);
-        transform-origin: top;
-        transition:
-          transform 0.55s ease,
-          z-index 0s 0.25s;
-      }
-      .seal {
-        left: 50%;
-        top: 56%;
-        width: 46px;
-        height: 46px;
-        margin: -23px 0 0 -23px;
-        border-radius: 50%;
-        background: radial-gradient(circle at 35% 30%, #7a4fa3, #4e2f6e);
-        color: #e9daf5;
-        font:
-          italic 600 1.05rem S,
-          serif;
-        display: flex !important;
-        align-items: center;
-        justify-content: center;
-        z-index: 6;
-        box-shadow: 0 2px 6px #0004;
-        transition: opacity 0.3s;
-      }
-      .env:hover .ef,
-      .env:focus-visible .ef {
-        transform: rotateX(180deg);
-        z-index: 0;
-      }
-      .env:hover .seal,
-      .env:focus-visible .seal {
-        opacity: 0;
-      }
-      .env:hover .ep,
-      .env:focus-visible .ep {
-        transform: translateY(-38%);
-      }
-      .ecap h3 {
-        margin-top: 0.2rem;
-      }
-      .ecap p {
-        margin: 0;
-      }
       /* ========== CV ========== */
       .cvw {
         max-width: 900px;
@@ -857,7 +729,7 @@
           serif;
         margin-top: 10px;
       }
-      /* ========== Pop-ups: photo viewer, letter, thesis reader ========== */
+      /* ========== Pop-ups: photo viewer, thesis reader ========== */
       dialog {
         margin: auto;
         border: 0;
@@ -872,18 +744,6 @@
       #light img {
         max-height: 90vh;
         cursor: zoom-out;
-      }
-      #lt {
-        width: min(720px, 94vw);
-        background: #faf2df;
-        background-image: linear-gradient(#ffffff55, #e9d9b522);
-        border-radius: 4px;
-        box-shadow: 0 30px 80px #0006;
-        overflow: auto;
-      }
-      #lt[open] {
-        animation: unfold 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
-        transform-origin: top center;
       }
       @keyframes unfold {
         from {
@@ -902,59 +762,6 @@
         border: 0;
         color: var(--soft);
         cursor: pointer;
-      }
-      #ltb {
-        padding: 44px 54px 40px;
-        font-family: S, Georgia, serif;
-        font-size: 1.02rem;
-        line-height: 1.7;
-        color: #2b2220;
-      }
-      #ltb p {
-        margin-bottom: 0.9rem;
-        text-align: justify;
-        hyphens: auto;
-      }
-      .lh {
-        font-size: 0.92rem;
-        line-height: 1.5;
-        margin-bottom: 1.4rem;
-        border-bottom: 1px solid #d9c9a5;
-        padding-bottom: 1rem;
-      }
-      .lh h3 {
-        margin-top: 1rem;
-        font-size: 1.15rem;
-      }
-      .ld {
-        text-align: right !important;
-        margin: 1rem 0 0 !important;
-      }
-      .ls {
-        margin-top: 1.6rem;
-        text-align: right;
-        font-style: italic;
-      }
-      .ls span {
-        font-style: normal;
-        font-size: 0.85rem;
-        color: #6b5e54;
-      }
-      .ln {
-        font:
-          0.8rem/1.5 N,
-          sans-serif;
-        color: #6b5e54;
-        border-top: 1px dashed #d9c9a5;
-        padding-top: 0.8rem;
-        margin-top: 1.6rem;
-        text-align: left !important;
-      }
-      .lp {
-        font:
-          0.9rem N,
-          sans-serif;
-        text-align: left !important;
       }
       #reader {
         width: min(860px, 96vw);
@@ -1005,7 +812,6 @@
         }
         .pane,
         .two,
-        .envs,
         .sheets {
           grid-template-columns: 1fr;
         }
@@ -1056,9 +862,6 @@
         .fg {
           grid-template-columns: 1fr 1fr;
         }
-        #ltb {
-          padding: 30px 22px;
-        }
       }
       /* ========== Respect reduced-motion settings ========== */
       @media (prefers-reduced-motion: reduce) {
@@ -1084,8 +887,6 @@
           ><a href="#about" data-s="about"><span lang="en">About</span><span lang="el">Σχετικά</span></a
           ><a href="#journey" data-s="journey"
             ><span lang="en">Journey</span><span lang="el">Διαδρομή</span></a
-          ><a href="#letters" data-s="letters"
-            ><span lang="en">Letters</span><span lang="el">Συστατικές</span></a
           ><a href="#scrapbook" data-s="scrapbook"
             ><span lang="en">Scrapbook</span><span lang="el">Λεύκωμα</span></a
           ><a href="#cv" data-s="cv"><span lang="en">CV</span><span lang="el">Βιογραφικό</span></a>
@@ -1121,8 +922,6 @@
           <p class="actions c">
             <a class="btn" href="#work"
               ><span lang="en">See the work</span><span lang="el">Δες τα έργα</span></a
-            ><a class="btn ghost" href="#letters"
-              ><span lang="en">Letters</span><span lang="el">Συστατικές</span></a
             >
           </p>
           <p class="strip-t meta">
@@ -1768,57 +1567,8 @@
           <div id="jp" class="jp" aria-live="polite"></div>
         </div>
       </section>
-      <!-- ---------- Letters of recommendation ---------- -->
-      <section id="letters" class="sec tint">
-        <div class="wrap">
-          <h2 class="st">
-            <span lang="en">Letters of recommendation</span><span lang="el">Συστατικές επιστολές</span>
-          </h2>
-          <p class="sub">
-            <span lang="en"
-              >Two professors wrote these for my M.Sc. application. The letters are available on request.</span
-            ><span lang="el"
-              >Δύο καθηγητές τις έγραψαν για την αίτηση στο μεταπτυχιακό. Οι επιστολές είναι διαθέσιμες κατόπιν αιτήματος.</span
-            >
-          </p>
-          <div class="envs">
-            <div class="eslot">
-              <button class="env" data-k="vart" style="--r: -2deg">
-                <span class="eb"></span><span class="ep"><i></i><i></i><i></i><i></i></span
-                ><span class="ef"></span><span class="eq"></span><span class="seal">DP</span>
-              </button>
-              <div class="ecap">
-                <h3>
-                  <span lang="en">Panagiotis Vartholomeos</span><span lang="el">Παναγιώτης Βαρθολομαίος</span>
-                </h3>
-                <p class="meta">
-                  <span lang="en">Assistant Professor, NTUA · thesis supervisor</span
-                  ><span lang="el">Επίκουρος Καθηγητής, ΕΜΠ · επιβλέπων πτυχιακής</span>
-                </p>
-                <p class="meta"><span lang="en">April 2026</span><span lang="el">Απρίλιος 2026</span></p>
-              </div>
-            </div>
-            <div class="eslot">
-              <button class="env" data-k="kak" style="--r: 2deg">
-                <span class="eb"></span><span class="ep"><i></i><i></i><i></i><i></i></span
-                ><span class="ef"></span><span class="eq"></span><span class="seal">DP</span>
-              </button>
-              <div class="ecap">
-                <h3>
-                  <span lang="en">Athanasios Kakarountas</span><span lang="el">Αθανάσιος Κακαρούντας</span>
-                </h3>
-                <p class="meta">
-                  <span lang="en">Professor, University of Thessaly · Head of Department</span
-                  ><span lang="el">Καθηγητής, Πανεπιστήμιο Θεσσαλίας · Πρόεδρος Τμήματος</span>
-                </p>
-                <p class="meta"><span lang="en">May 2026</span><span lang="el">Μάιος 2026</span></p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
       <!-- ---------- Scrapbook ---------- -->
-      <section id="scrapbook" class="sec">
+      <section id="scrapbook" class="sec tint">
         <div class="wrap">
           <h2 class="st"><span lang="en">Scrapbook</span><span lang="el">Λεύκωμα</span></h2>
           <p class="sub">
@@ -1845,7 +1595,7 @@
         </div>
       </section>
       <!-- ---------- CV ---------- -->
-      <section id="cv" class="sec tint">
+      <section id="cv" class="sec">
         <div class="wrap">
           <h2 class="st"><span lang="en">Curriculum vitae</span><span lang="el">Βιογραφικό</span></h2>
           <p class="sub">
@@ -1904,7 +1654,6 @@
           <h3><span lang="en">Pages</span><span lang="el">Σελίδες</span></h3>
           <a href="#work"><span lang="en">Work</span><span lang="el">Έργα</span></a
           ><a href="#journey"><span lang="en">Journey</span><span lang="el">Διαδρομή</span></a
-          ><a href="#letters"><span lang="en">Letters</span><span lang="el">Συστατικές</span></a
           ><a href="#cv"><span lang="en">CV</span><span lang="el">Βιογραφικό</span></a>
         </div>
         <div>
@@ -1935,24 +1684,6 @@
     </footer>
     <!-- ============ Pop-ups ============ -->
     <dialog id="light"><img alt="" /></dialog>
-    <dialog id="lt">
-      <button class="x" id="ltc" aria-label="Close">×</button>
-      <article id="ltb"></article>
-    </dialog>
-    <!-- ============ Letter texts (English and Greek) ============ -->
-    <template id="L-vart"
-      ><div class="lh">
-        <strong><span lang="en">Panagiotis Vartholomeos</span><span lang="el">Παναγιώτης Βαρθολομαίος</span></strong><br /><span lang="en">Assistant Professor, NTUA</span><span lang="el">Επίκουρος Καθηγητής, ΕΜΠ</span>
-        <h3><span lang="en">Available on request</span><span lang="el">Διαθέσιμη κατόπιν αιτήματος</span></h3>
-      </div>
-      <p><span lang="en">For this letter of recommendation, please write to</span><span lang="el">Για αυτή τη συστατική επιστολή, γράψε μου στο</span> <a href="mailto:dimitraprap@gmail.com">dimitraprap@gmail.com</a>.</p></template
-    ><template id="L-kak"
-      ><div class="lh">
-        <strong><span lang="en">Athanasios Kakarountas</span><span lang="el">Αθανάσιος Κακαρούντας</span></strong><br /><span lang="en">Professor, University of Thessaly</span><span lang="el">Καθηγητής, Πανεπιστήμιο Θεσσαλίας</span>
-        <h3><span lang="en">Available on request</span><span lang="el">Διαθέσιμη κατόπιν αιτήματος</span></h3>
-      </div>
-      <p><span lang="en">For this letter of recommendation, please write to</span><span lang="el">Για αυτή τη συστατική επιστολή, γράψε μου στο</span> <a href="mailto:dimitraprap@gmail.com">dimitraprap@gmail.com</a>.</p></template
-    >
     <!-- ============ Thesis reader ============ -->
     <dialog id="reader">
       <div class="bar">
@@ -2094,20 +1825,6 @@
             { rootMargin: "-45% 0px -50% 0px" },
           ).observe(s),
         );
-      /* letters */
-      const lt = id("lt");
-      $(".env").forEach(
-        (b) =>
-          (b.onclick = () => {
-            id("ltb").innerHTML = id("L-" + b.dataset.k).innerHTML;
-            lt.showModal();
-            lt.scrollTop = 0;
-          }),
-      );
-      id("ltc").onclick = () => lt.close();
-      lt.addEventListener("click", (e) => {
-        if (e.target === lt) lt.close();
-      });
       const reader = id("reader"),
         pages = id("pages"),
         num = id("num");
